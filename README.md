@@ -1,2 +1,17 @@
-# cybersecurity-ethical-hacking-projects
-This repository contains Cybersecurity &amp; Ethical Hacking internship projects including Network Scanning, Vulnerability Assessment, and Social Engineering Awareness Simulation. These projects demonstrate basic ethical hacking concepts, cybersecurity awareness, and security analysis skills.
+
+# Cybersecurity & Ethical Hacking Internship Projects
+
+## Projects Included
+1. Network Scanning & Information Gathering
+2. Vulnerability Assessment
+3. Social Engineering Awareness Simulation
+
+## Tools Used
+- Nmap
+- Nessus Essentials
+
+## Skills Learned
+- Network Security
+- Ethical Hacking
+- Vulnerability Assessment
+- Cyber Awareness
